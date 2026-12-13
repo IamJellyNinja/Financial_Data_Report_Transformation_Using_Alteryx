@@ -1,6 +1,5 @@
 
 Dear Recruiter , please download and review my Alteryx file ! I particularly love alteryx as it gives a quick and optimize way of handling big data !
-Personally , it feels like playing a puzzle :3 ~ 
 
 ## Project Overview
 
@@ -39,6 +38,8 @@ Raw Data → Standardisation → Data Quality Validation → Exception Handling 
 4. Tax anomaly monitoring output
 
 ## Possible Output Tools
+
+The second workflow - it showcase one of the automation work I have performed in SCB by replacing manual work in excel via alteryx . Basically look up table and data transformation .
 
 Alteryx Designer, Microsoft Excel or Tableau (for downstream visualisation).etc
 
