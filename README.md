@@ -4,6 +4,7 @@ Dear Recruiter , please download and review my Alteryx file ! I particularly lov
 ## Project Overview
 
 An Alteryx-based data preprocessing and monitoring project designed to identify data quality issues in synthetic GST transaction records.
+The second workflow showcase one of the automation work I have performed in SCB by replacing manual work in excel via alteryx . Basically look up table and data transformation .
 
 ## Objectives
 
@@ -13,6 +14,7 @@ An Alteryx-based data preprocessing and monitoring project designed to identify 
 - Validate GST codes and transaction values.
 - Integrate business reference data using Alteryx Join.
 - Generate data quality exceptions for further review.
+- Replace manual excel work through automation
 
 ## Technical Skills Demonstrated
 
@@ -25,6 +27,8 @@ An Alteryx-based data preprocessing and monitoring project designed to identify 
 - Duplicate Detection
 - Exception Handling
 - Data Quality Monitoring
+- Data Joins
+- Data Transformation (sort , select , formula ， SUM）
 
 ## Workflow
 
@@ -36,10 +40,11 @@ Raw Data → Standardisation → Data Quality Validation → Exception Handling 
 2. Data quality exception report
 3. Business reference enrichment
 4. Tax anomaly monitoring output
+5. Replaced manual vlook up and monthly data transformation
 
 ## Possible Output Tools
 
-The second workflow - it showcase one of the automation work I have performed in SCB by replacing manual work in excel via alteryx . Basically look up table and data transformation .
+
 
 Alteryx Designer, Microsoft Excel or Tableau (for downstream visualisation).etc
 
